@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mondo Pizza</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #006400;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 5px;
+}
+
+header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Buttons */
+.top-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.top-actions a {
+  background: #006400;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.top-actions a:hover {
+  background: #004d00;
+}
+
+/* Card */
+.card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 1000px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Menu Layout */
+.card.horizontal {
+  display: flex;
+  gap: 20px;
+}
+
+.card.horizontal img {
+  width: 45%;
+  border-radius: 12px;
+}
+
+.menu-text {
+  width: 55%;
+}
+
+.menu-text section {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.menu-text h3 {
+  margin-top: 0;
+  color: #006400;
+}
+
+.menu-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-text li {
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 0;
+}
+
+.menu-text span {
+  background: #006400;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.9em;
+}
+
+/* Best Seller */
+.best {
+  color: #e67e22;
+  font-weight: bold;
+}
+.ingredients {
+  font-size: 0.85em;
+  color: #666;
+  margin: 3px 0 0 0;
+    border-bottom: 1px dashed #ddd;
+
+}
+
+
+
+.best::after {
+  content: " ★ Best Seller";
+}
+
+/* Opening Hours */
+.hours {
+  text-align: center;
+  line-height: 1.8;
+}
+
+/* Map */
+.map iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 12px;
+  border: none;
+}
+
+/* WhatsApp */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .card.horizontal {
+    flex-direction: column;
+  }
+
+  .card.horizontal img,
+  .menu-text {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>Mondo Pizza</h1>
+  <p>Dove la qualità incontra il vero gusto italiano</p>
+</header>
+
+
+<div class="top-actions">
+  <a href="MENU.pdf" download><i class="fa fa-file-pdf"></i> Download PDF</a>
+</div>
+
+<!-- MENU -->
+<div class="card horizontal">
+  <img src="Menu.jpg" alt="Menu">
+
+  <div class="menu-text">
+
+    <section>
+      <h3>🍕 Pizze Tradizionali</h3>
+      <ul>
+        <li class="best">Margherita <span>€5.00</span></li>
+        <p class="ingredients">Salsa di pomodoro, Mozzarella, Basilico</p>
+        <li>Marinara <span>€4.00</span></li>
+         <li>Prosciutto <span>€6.00</span></li>
+  <li>Prosciutto e Funghi <span>€6.50</span></li>
+  <li>Calabrese <span>€6.00</span></li>
+  <li>Capricciosa <span>€6.50</span></li>
+  <li>Quattro Stagioni <span>€7.00</span></li>
+  <li>Quattro Formaggi <span>€6.50</span></li>
+  <li>Americana <span>€6.50</span></li>
+  <li>Patatine <span>€6.00</span></li>
+  <li>Napoli <span>€5.00</span></li>
+  <li>Romana <span>€5.50</span></li>
+  <li>Siciliana <span>€6.00</span></li>
+  <li>Tonno <span>€6.00</span></li>
+  <li>Tonno e Cipolle <span>€6.50</span></li>
+  <li>Porcini <span>€6.50</span></li>
+  <li>Rucola <span>€5.50</span></li>
+  <li>Speck <span>€6.50</span></li>
+  <li>Crudo <span>€6.50</span></li>
+  <li>Wurstel <span>€5.50</span></li>
+  <li>Pugliese <span>€5.50</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>🍕 Pizze Speciali</h3>
+      <ul>
+       <li>Anduja <span>€6.00</span></li>
+  <li>Vegetariana <span>€7.00</span></li>
+  <li>Frutti di Mare <span>€6.50</span></li>
+  <li>Italiana <span>€7.00</span></li>
+  <li>Cairo <span>€7.00</span></li>
+  <li>Mare e Monti <span>€7.00</span></li>
+  <li>Diplomatica <span>€6.50</span></li>
+  <li>Brianzola <span>€6.00</span></li>
+  <li>P.S.W. <span>€7.00</span></li>
+  <li>Strong <span>€7.00</span></li>
+  <li>Valtellina <span>€7.00</span></li>
+  <li>Incubo <span>€7.00</span></li>
+  <li>Delicata <span>€6.50</span></li>
+  <li>Biancaneve <span>€6.00</span></li>
+  <li>Primavera <span>€6.50</span></li>
+  <li>Pizza Kebab <span>€7.50</span></li>
+  <li>Contadina <span>€7.00</span></li>
+  <li>Rustichella <span>€7.00</span></li>
+  <li>Tirolese <span>€7.00</span></li>
+  <li>Boscaiola <span>€6.50</span></li>
+  <li>Bufala <span>€6.50</span></li>
+  <li>Sapori di Mare <span>€7.00</span></li>
+  <li>Fumé <span>€7.00</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>🥙 Calzone</h3>
+      <ul>
+      <li  class="best">Liscio <span>€6.00</span></li>
+  <li>Farcito <span>€6.50</span></li>
+  <li>Quattro Formaggi <span>€6.50</span></li>
+  <li>Fagotto <span>€6.00</span></li>
+  <li>Incartata allo Speck <span>€7.00</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>🥖 Focaccia</h3>
+      <ul>
+          <li  class="best">LiscIa <span>€2.50</span></li>
+  <li>Speck e Grana <span>€5.00</span></li>
+  <li>Focaccia del Barro <span>€5.50</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>🥙 Kebab</h3>
+      <ul>
+         <li class="best">Panino Kebab <span>€4.50</span></li>
+  <li>Piadina Kebab <span>€5.00</span></li>
+  <li>Vaschetta Kebab <span>€6.00</span></li>
+      </ul>
+    </section>
+
+<section>
+      <h3>🍟 Rosticceria</h3>
+      <ul>
+<li>Patatine Fritte Piccole <span>€3.50</span></li>
+  <li>Patatine Fritte Grandi <span>€5.50</span></li>         
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<!-- OPENING HOURS -->
+<div class="card hours">
+ <h2>🕒 Orari di Apertura</h2>
+<p>
+  Aperto tutti i giorni<br>
+  dalle 11:30 alle 14:30<br>
+  e dalle 17:30 alle 22:00
+</p>
+
+</div>
+
+<!-- MAP -->
+<div class="card map">
+  <h2>📍 Find Us</h2>
+  <iframe 
+    src="https://www.google.com/maps?q=Rome&output=embed">
+  </iframe>
+</div>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/0399208118" class="whatsapp-btn" target="_blank">
+  <i class="fab fa-whatsapp"></i> Order Now
+</a>
+
+</body>
+</html>
